@@ -1,7 +1,8 @@
 # Sales-Dashboard
-ect Overview
+1
+Project Overview
 This Sales Dashboard project provides insights into sales performance, revenue trends, customer behavior, and product profitability. The dashboard helps business users monitor key performance indicators (KPIs) and make data-driven decisions.
-🎯 Objectives
+🎯2 Objectives
 
 - Track Total Sales, Profit, and Quantity Sold
 - Analyze monthly sales trends
@@ -16,7 +17,7 @@ This Sales Dashboard project provides insights into sales performance, revenue t
 - Region-wise Sales Distribution
 - Top 10 Products by Revenue
 - Interactive Filters and Slicers
-🛠 Tools Used
+🛠3 Tools Used
 
 - Microsoft Excel
 - Power BI
@@ -28,7 +29,7 @@ This Sales Dashboard project provides insights into sales performance, revenue t
 - Analyzed seasonal sales patterns
 - Compared sales performance across regions
 - Discovered key profit-driving categories
-📂 Dataset
+📂 4 Dataset
 Sales dataset containing:
 
 - Order Date
@@ -38,9 +39,8 @@ Sales dataset containing:
 - Profit
 - Customer Details
 - Region Information
-📸 Dashboard Preview
-(Add dashboard screenshot here)
-🚀 Skills Demonstrated
+
+🚀5 Skills Demonstrated
 
 - Data Cleaning
 - Data Transformation
@@ -48,6 +48,32 @@ Sales dataset containing:
 - Data Visualization
 - KPI Development
 - Business Analysis
-👨‍💻 Author
+👨‍💻 6 Author
 B.Com Graduate | Aspiring Data Analyst & Data Scientist
-Screenshot 
+Business Impact & insight
+
+7 Business Impact
+
+- Improved visibility into sales performance across products, regions, and time periods.
+- Enabled faster decision-making through real-time KPI monitoring.
+- Helped identify high-performing products contributing the most revenue.
+- Supported inventory planning by highlighting top-selling categories.
+- Assisted management in focusing on profitable regions and customer segments.
+Key Insights
+
+- Sales were highest during peak seasonal periods, indicating opportunities for targeted promotions.
+- A small group of products generated a significant portion of total revenue.
+- Certain regions consistently outperformed others in both sales and profit.
+- Some products achieved high sales volume but delivered lower profit margins.
+- Customer purchasing patterns revealed opportunities for cross-selling and upselling strategies.
+Recommendations
+
+- Increase marketing efforts for top-performing products.
+- Optimize pricing and promotions for low-margin products.
+- Expand successful strategies used in high-performing regions.
+- Focus on customer retention programs for repeat buyers.
+- Use sales forecasting to improve inventory management and reduce stock shortages.
+8 Dashboard Overview:
+
+8
+Screenshot: https://github.com/Aliya-Warsia/Sales-Dashboard/blob/main/Screenshot%202026-11-26%20135013.png
