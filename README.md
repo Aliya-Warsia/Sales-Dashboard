@@ -1,6 +1,8 @@
-# Sales-Dashboard
-1
-Project Overview
+## Sales-Dashboard
+
+
+
+1 Project Overview
 This Sales Dashboard project provides insights into sales performance, revenue trends, customer behavior, and product profitability. The dashboard helps business users monitor key performance indicators (KPIs) and make data-driven decisions.
 🎯2 Objectives
 
